@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.container {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+    text-align: center;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHwfapdH2c-MOsNX_pzBzT6q9ogyVr3IgBxQ&s);
+    background-size: cover;
+}
+
+form {
+    
+    width: 100%;
+    border: 1px solid gray;
+    padding: 20px;
+    margin: 20px;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 20px 0px;
+}
+h1{
+    color: aliceblue;
+}
+button {
+    background-color: rgb(14, 11, 11);
+    border: none;
+    color: white;
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(199, 18, 18);
+}
+
+
+.card {
+    padding: 20px;
+    width: 100%;
+    text-align: left;
+    color:white;
+}
